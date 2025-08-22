@@ -1,0 +1,7 @@
+.recordField {
+  margin-bottom: 16px;
+}
+
+.recordField:last-child {
+  margin-bottom: 0;
+}

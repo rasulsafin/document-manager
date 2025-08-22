@@ -1,0 +1,57 @@
+.icon-role {
+  stroke: #b3b3b3;
+}
+
+.icon-role.active * {
+  stroke: #fff;
+}
+
+.role-card-container {
+  display: flex;
+  flex-direction: row;
+  align-items: flex-start;
+  flex-wrap: wrap;
+}
+
+.role-card {
+  width: 100%;
+  height: 43px;
+  border-radius: 5px;
+  margin: 10px 10px 10px 0;
+  padding: 12px;
+  background-color: #fff;
+}
+
+.remove-role-btn-container {
+  display: flex;
+  justify-content: end;
+  margin-top: 10px;
+  gap: 10px;
+}
+
+.role-checkbox {
+  padding-right: 23px;
+}
+
+.container-role-checboxes {
+  display: flex;
+  flex-direction: row;
+}
+
+.chechddd {
+  display: flex;
+  flex-direction: row;
+}
+
+.role-close-btn {
+  position: absolute;
+  right: 25px;
+  cursor: pointer;
+  top: 20px;
+}
+
+.refactor-container-role-btn {
+  display: flex;
+  gap: 10px;
+  margin-top: 10px;
+}

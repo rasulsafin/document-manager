@@ -1,0 +1,54 @@
+version: '2.4'
+
+networks:
+  default:
+    external: true
+    name: net-nginx-proxy
+
+services:
+  dm:
+    container_name: dm_app-$CI_COMMIT_REF_SLUG
+    restart: on-failure
+    image: $IMAGE_NAME_BACKEND
+    environment:
+      - TZ=Europe/Moscow
+      - DB_HOST=dm_db-bim  # Имя контейнера базы данных
+      - DB_PORT=5432
+      - DB_USER=postgres
+      - DB_PASSWORD=avanger1
+      - DB_NAME=dm_db_actual
+    labels:
+      - "traefik.enable=true"
+      - "traefik.http.routers.dm-app-bimscanner.entryPoints=http"
+      - "traefik.http.routers.dm-app-bimscanner.rule=Host(`dm-dev.bimscanner.com`) && PathPrefix(`/api/`)"
+      - "traefik.http.routers.dm-app-bimscanner.service=dm-app-service-bimscanner"
+      - "traefik.http.services.dm-app-service-bimscanner.loadbalancer.server.port=80"
+
+  database:
+    container_name: dm_db-bim
+    image: postgres:15.2-alpine3.17
+    restart: always
+    volumes:
+      - /home/dev/docker/dm-bim/DB_postrges:/var/lib/postgresql/data #костыльно скопировал базу на хосте и похуй
+    environment:
+      POSTGRES_USER: "postgres"
+      POSTGRES_PASSWORD: "avanger1"
+      POSTGRES_DB: "dm_db_actual"
+    labels:
+      - "traefik.enable=true"
+      - "traefik.tcp.routers.db-test-service-bimscanner.entryPoints=db-test1"
+      - "traefik.tcp.routers.db-test-service-bimscanner.rule=ClientIP(`192.168.0.0/16`)"
+      - "traefik.tcp.routers.db-test-service-bimscanner.service=db-test-service-bimscanner"
+      - "traefik.tcp.services.db-test-service-bimscanner.loadbalancer.server.port=5432"
+
+  pwa-react:
+    container_name: dm_pwa-react-$CI_COMMIT_REF_SLUG
+    image: $IMAGE_NAME_FRONTEND
+    restart: always
+    environment:
+      # Fixes bug where websocket connection is fixed to default port 3000
+      - WDS_SOCKET_PORT=0
+    labels:
+      - "traefik.enable=true"
+      - "traefik.http.routers.dm-dev-bimscanner.rule=Host(`dm-dev.bimscanner.com`)"
+      - "traefik.http.services.dm-dev-bimscanner-service.loadbalancer.server.port=3000"

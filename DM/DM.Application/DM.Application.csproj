@@ -1,0 +1,14 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net6.0</TargetFramework>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\DM.Common\DM.Common.csproj" />
+    <ProjectReference Include="..\DM.Core.FileManager\DM.Core.FileManager.csproj" />
+    <ProjectReference Include="..\DM.Domain\DM.Domain.csproj" />
+    <ProjectReference Include="..\DM.Infrastructure\DM.Infrastructure.csproj" />
+  </ItemGroup>
+
+</Project>

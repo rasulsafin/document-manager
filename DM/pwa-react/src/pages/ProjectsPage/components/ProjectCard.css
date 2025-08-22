@@ -1,0 +1,85 @@
+.project-card {
+  background-color: white;
+  border-radius: 5px;
+  padding: 16px;
+  width: 321px;
+  height: 235px;
+  margin: 12px 12px 0 0;
+  display: flex;
+  justify-content: flex-start;
+  flex-direction: column;
+}
+
+.project-title {
+  font-style: normal;
+  font-weight: 600;
+  font-size: 24px;
+  letter-spacing: 0.012em;
+  text-wrap: nowrap;
+}
+
+
+.project-title-container {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+}
+
+.project-date {
+  font-style: normal;
+  font-weight: 400;
+  font-size: 12px;
+  line-height: 14px;
+  letter-spacing: 0.012em;
+  color: #817f7d;
+}
+
+.users-in-project {
+  background: #F4F6DF;
+  border-radius: 3px;
+  width: 119px;
+  height: 30px;
+  display: flex;
+  margin-top: 15px;
+  margin-bottom: 15px;
+  align-items: center;
+  justify-content: center;
+}
+
+.quantity-users-text {
+  padding: 1px;
+  font-size: 12px;
+  font-weight: 700;
+  color: #D1DC00;
+}
+
+.btn-project {
+  width: 289px;
+  height: 43px;
+  background-color: #2d2926;
+  color: #fff;
+  border: none;
+}
+
+.btn-holder {
+  margin-top: 50px;
+  display: flex;
+  justify-content: flex-end;
+}
+
+.project-modal-container {
+  display: flex;
+  direction: row;
+  gap: 20px;
+}
+
+.footer-btns-conatiner {
+  display: flex;
+  direction: row;
+  justify-content: space-between;
+  margin-top: 20px;
+}
+
+.save-project-btn {
+  margin-right: 20px;
+}

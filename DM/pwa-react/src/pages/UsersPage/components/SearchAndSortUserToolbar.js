@@ -1,0 +1,52 @@
+import React from "react";
+import { useDispatch } from "react-redux";
+import {
+  searchUsersByName,
+  sortUsersByNameAsc,
+  sortUsersByNameDesc,
+} from "../../../services/usersSlice";
+import { SearchBar } from "../../../components/searchBar/SearchBar";
+import { Controls } from "../../../components/controls/Controls";
+
+export function SearchAndSortUserToolbar() {
+  const dispatch = useDispatch();
+
+  function filterByInput(e) {
+    dispatch(searchUsersByName(e.target.value));
+  }
+
+  const handleSortByAsc = () => {
+    dispatch(sortUsersByNameAsc());
+  };
+
+  const handleSortByDesc = () => {
+    dispatch(sortUsersByNameDesc());
+  };
+
+  return (
+    <>
+      <SearchBar onChange={(e) => filterByInput(e)} />
+      <Controls.Button
+        className="ml-0"
+        style={{
+          backgroundColor: "#2D2926",
+          color: "#FFF",
+          border: "none",
+        }}
+        onClick={handleSortByAsc}
+      >
+        От А до Я
+      </Controls.Button>
+      <Controls.Button
+        style={{
+          backgroundColor: "#FFF",
+          color: "#2D2926",
+          border: "none",
+        }}
+        onClick={handleSortByDesc}
+      >
+        От Я до А
+      </Controls.Button>
+    </>
+  );
+}

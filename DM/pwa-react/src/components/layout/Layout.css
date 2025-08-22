@@ -1,0 +1,70 @@
+.custom-container {
+  height: 100%;
+  width: 100%;
+  display: flex;
+}
+
+.component-container {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  width: 100%;
+  padding: 24px;
+}
+
+.header-toolbar {
+  top: 0;
+  background-color: #f4f4f4;
+  padding-top: 10px;
+}
+
+.header-toolbar-profile{
+  top: 0;
+  background-color: #f4f4f4;
+  padding-top: 10px;
+  display: flex;
+  flex-direction: row;
+  padding-bottom: 30px;
+  justify-content: space-between;
+  width: 520px;
+}
+
+
+.header-edit-Icon{
+  display: flex;
+  cursor: pointer;
+  align-items: center;
+}
+
+.header-title {
+  font-size: 32px;
+  font-weight: 600;
+  line-height: 38px;
+}
+
+.saveBtnContainer{
+  display: flex;
+  flex-direction: row;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.archove-btn-container {
+  position: fixed;
+  right: 20px;
+  bottom: 20px;
+}
+
+.archove-btn {
+  background: #D1DC00;
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  cursor: pointer;
+  text-align: center;
+  margin: 0 auto;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border: none;
+}

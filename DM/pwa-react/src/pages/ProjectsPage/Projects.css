@@ -1,0 +1,118 @@
+.card-container {
+  display: flex;
+  flex-direction: row;
+  align-items: flex-start;
+  flex-wrap: wrap;
+}
+
+.archive-card-container {
+  display: flex;
+  flex-wrap: wrap;
+}
+
+.project-update-modal-header {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+}
+
+.project-modal-close-btn {
+  cursor: pointer;
+  position: relative;
+  top: 5px;
+  right: 5px;
+}
+
+.archive-modal-title {
+  font-size: 2rem;
+}
+
+.archive-mdal-close-btn {
+  margin-top: 15px;
+  cursor: pointer;
+}
+
+.archive-modal-header {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+}
+
+.new-project-card {
+  background: #ebebeb;
+  border-radius: 5px;
+  padding: 16px;
+  width: 321px;
+  height: 235px;
+  margin: 12px 12px 12px 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+}
+
+.btn-add-project {
+  width: 50px;
+  height: 50px;
+  background: #b3b3b3;
+  border: none;
+  border-radius: 30px;
+  font-size: 30px;
+  font-weight: bold;
+  color: #ffffff;
+  transition: all 0.4s ease;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.btn-add-project:hover {
+  transform: rotate(90deg);
+}
+
+.label-add-project {
+  color: #b3b3b3;
+  font-style: normal;
+  font-weight: 600;
+  font-size: 16px;
+  line-height: 19px;
+  display: flex;
+  align-items: flex-end;
+  letter-spacing: 0.012em;
+}
+
+.toolbar-project {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.btn-options {
+  background-color: #ffffff;
+  color: #2d2926;
+  border: none;
+}
+
+.btn-options:hover {
+  background-color: #ffffff;
+  color: #2d2926;
+  border: none;
+}
+
+.btn-options.active {
+  background-color: #2d2926;
+  color: #ffffff;
+  border: none;
+}
+
+.role-checkbox {
+  display: "flex";
+  justify-content: "center";
+  align-items: "center";
+  padding-right: 58px;
+}
+
+.role-checkbox:last-child {
+  padding-right: 0;
+}

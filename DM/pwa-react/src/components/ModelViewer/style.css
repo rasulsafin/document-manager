@@ -1,0 +1,198 @@
+.canvas-container {
+  width: 100%;
+  height: 100%;
+  position: relative;
+}
+
+.canvas-xeokit {
+  width: 100%;
+  height: 100%;
+  top: 0;
+  left: 0;
+  position: absolute;
+  background: lightblue linear-gradient(lightblue, white);
+}
+
+/* CONTEXT MENU*/
+.xeokit-context-menu {
+  font-family: "Roboto", sans-serif;
+  font-size: 19px;
+  display: none;
+  z-index: 300000;
+  background: transparent !important;
+  border: none !important;
+  border-radius: 10px;
+  overflow: hidden;
+  padding: 0;
+  width: 250px;
+}
+
+.xeokit-context-menu ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.xeokit-context-menu-item {
+  list-style-type: none;
+  padding: 4px 20px 4px 10px;
+  color: black;
+  /*background: rgba(255, 255, 255, 0.46);*/
+  background: rgba(255, 255, 255, 0.9) !important;
+  backdrop-filter: blur(15px) !important;
+  cursor: pointer;
+  width: 100%;
+}
+
+.xeokit-context-menu-item:not(:last-child) {
+  border-bottom: 1px solid rgba(0, 0, 0, 0.12);
+}
+
+.xeokit-context-menu-item:hover {
+  opacity: 0.7;
+}
+
+.xeokit-context-menu-item span {
+  display: inline-block;
+}
+
+#treeViewContainer {
+  pointer-events: all;
+  background-color: rgba(255, 255, 255, 0.2);
+  color: black;
+  z-index: 200000;
+  float: left;
+  padding-left: 10px;
+  font-family: "Roboto", sans-serif;
+  font-size: 15px;
+  user-select: none;
+  -ms-user-select: none;
+  -moz-user-select: none;
+  -webkit-user-select: none;
+}
+
+#treeViewContainer ul {
+  list-style: none;
+  padding-left: 1.75em;
+  pointer-events: none;
+}
+
+#treeViewContainer ul li {
+  position: relative;
+  width: 500px;
+  pointer-events: none;
+  padding-top: 3px;
+  padding-bottom: 3px;
+  vertical-align: middle;
+}
+
+#treeViewContainer ul li a {
+  background-color: #eee;
+  border-radius: 50%;
+  color: #000;
+  display: inline-block;
+  height: 1.5em;
+  left: -1.5em;
+  position: absolute;
+  text-align: center;
+  text-decoration: none;
+  width: 1.5em;
+  pointer-events: all;
+}
+
+#treeViewContainer ul li a.plus {
+  background-color: #ded;
+  pointer-events: all;
+}
+
+#treeViewContainer ul li a.minus {
+  background-color: #eee;
+  pointer-events: all;
+}
+
+#treeViewContainer ul li a:active {
+  top: 1px;
+  pointer-events: all;
+}
+
+#treeViewContainer ul li span:hover {
+  color: white;
+  cursor: pointer;
+  background: black;
+  padding-left: 2px;
+  pointer-events: all;
+}
+
+#treeViewContainer ul li span {
+  display: inline-block;
+  width: calc(100% - 50px);
+  padding-left: 2px;
+  pointer-events: all;
+  height: 23px;
+}
+
+#treeViewContainer .highlighted-node {
+  /* Appearance of node highlighted with TreeViewPlugin#showNode() */
+  border: black solid 1px;
+  background: yellow;
+  color: black;
+  padding-left: 1px;
+  padding-right: 5px;
+  pointer-events: all;
+}
+
+/* Popover */
+
+.container-for-appbar {
+  width: 100%;
+  height: 80px;
+  z-index: 199;
+  position: absolute;
+  top: 0;
+  left: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.appbar-for-models {
+  background-color: #fff;
+  z-index: 100;
+  width: 200px;
+  height: 56px;
+  border-radius: 30px;
+  display: flex;
+  justify-content: space-evenly;
+  padding-left: 16px;
+  padding-right: 16px;
+  box-shadow: 0 10px 100px rgba(0, 0, 0, 0.3);
+}
+
+.icon-appbar {
+  padding: 0;
+  margin: 0;
+}
+
+.icon-appbar:hover * {
+  stroke: #c32a2a;
+}
+
+/* Annotation*/
+.annotation-marker {
+  position: absolute;
+  width: 25px;
+  height: 25px;
+  background: transparent;
+  border-left: 20px solid transparent !important;
+  border-right: 20px solid transparent !important;
+  border-bottom: 35px solid;
+  visibility: hidden;
+  z-index: 0;
+}
+
+.annotation-marker span {
+  position: absolute;
+  transform: translate(-30%, 10%);
+  color: #000000;
+  font-size: 26px;
+}

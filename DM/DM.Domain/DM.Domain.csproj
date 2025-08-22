@@ -1,0 +1,25 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+	<PropertyGroup>
+		<TargetFramework>net6.0</TargetFramework>
+		<OutputType>Library</OutputType>
+	</PropertyGroup>
+
+	<ItemGroup>
+		<PackageReference Include="AutoMapper" Version="12.0.1" />
+		<PackageReference Include="AutoMapper.Extensions.Microsoft.DependencyInjection" Version="12.0.1" />
+		<PackageReference Include="Microsoft.AspNetCore.StaticFiles" Version="2.2.0" />
+		<PackageReference Include="Microsoft.EntityFrameworkCore" Version="7.0.13" />
+		<PackageReference Include="Microsoft.IdentityModel.Tokens" Version="6.7.1" />
+		<PackageReference Include="System.IdentityModel.Tokens.Jwt" Version="6.7.1" />
+		<PackageReference Include="Xbim.Essentials" Version="5.1.341" />
+		<PackageReference Include="Xbim.Geometry" Version="5.1.437" />
+		<PackageReference Include="Xbim.Geometry.Engine.Interop" Version="5.1.437" />
+		<PackageReference Include="Xbim.Tessellator" Version="6.0.445" />
+	</ItemGroup>
+
+	<ItemGroup>
+	  <ProjectReference Include="..\DM.Core.DAL\DM.Core.DAL.csproj" />
+	</ItemGroup>
+</Project>
+
+
